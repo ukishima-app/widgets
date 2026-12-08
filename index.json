@@ -1,0 +1,51 @@
+{
+  "version": 1,
+  "widgets": [
+    {
+      "id": "de.jblab.widgets.uhr",
+      "name": "Uhr",
+      "version": "1.0.2",
+      "publisher": "jblab",
+      "package": "packages/de.jblab.widgets.uhr-1.0.2.jbwidget",
+      "sha256": "bf71a1aced541f6e660e51cbe9c970f54ad5b0158b0e165573be84a8d64a6ba0",
+      "description": "Uhrzeit, Datum und der Titel, der gerade läuft. Ein Klick blendet die Sekunden ein.",
+      "permissions": [
+        "media"
+      ],
+      "places": [
+        "notch",
+        "desktop"
+      ],
+      "preview": [
+        "Dienstag, 8. Dezember",
+        "07:36",
+        "♪ Titel · Interpret"
+      ],
+      "changes": "Kürzere Ränder, sanftes Einblenden und ein sichtbarer Klick."
+    },
+    {
+      "id": "de.jblab.widgets.wetter",
+      "name": "Wetter",
+      "version": "1.1.1",
+      "publisher": "jblab",
+      "package": "packages/de.jblab.widgets.wetter-1.1.1.jbwidget",
+      "sha256": "c8f1aa480d017d5b410e7fe29423c66091eb4d7a76b5a944608767b9740a0c21",
+      "description": "Temperatur, Wetterlage sowie Höchst- und Tiefstwert für deinen Ort. Die Daten kommen von Open-Meteo und werden alle 15 Minuten neu geladen.",
+      "permissions": [
+        "network:api.open-meteo.com",
+        "network:geocoding-api.open-meteo.com"
+      ],
+      "places": [
+        "notch",
+        "desktop"
+      ],
+      "preview": [
+        "Berlin",
+        "6°",
+        "Nieselregen · H 7° · T 0°"
+      ],
+      "changes": "Ort frei wählbar, mit Beispiel im leeren Feld."
+    }
+  ],
+  "apps": []
+}
