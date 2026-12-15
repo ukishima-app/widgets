@@ -4,63 +4,87 @@
   "apps": [
     {
       "id": "de.jblab.apps.fude",
-      "name": "Fude",
-      "version": "1.0.0",
+      "name": "Notes",
+      "version": "1.1.0",
       "publisher": "jblab",
-      "package": "packages/de.jblab.apps.fude-1.0.0.jbwidget",
-      "sha256": "477d08f798579f37fd06d55d545009921a65f5b2aeaccc14b5d1f26a98e20f9c",
+      "package": "packages/de.jblab.apps.fude-1.1.0.jbwidget",
+      "sha256": "f7c9508010bae31b90bf06005a704fcb2947496ade902d425a7ef272df62baaa",
       "description": "Notizen mit Titel und Text, die sich beim Schreiben selbst sichern. Alles bleibt auf diesem Mac.",
       "preview": [
         "Notizen",
-        "筆",
+        "Notes",
         "Gesichert auf diesem Mac"
       ],
-      "changes": "Erste Version.",
+      "changes": "Neuer Name, eigenes App-Symbol und eine Vorschau in Ichiba.",
       "kind": "app",
       "window": [
         860,
         560
-      ]
+      ],
+      "screenshot": "screenshots/de.jblab.apps.fude-1.1.0.png"
     },
     {
       "id": "de.jblab.apps.ko",
       "name": "Kō",
-      "version": "1.0.1",
+      "version": "1.1.0",
       "publisher": "jblab",
-      "package": "packages/de.jblab.apps.ko-1.0.1.jbwidget",
-      "sha256": "f0cf09a82d2f386eeacd0e0aa0db77b17a9843205594aad6b47c076e785ea9da",
+      "package": "packages/de.jblab.apps.ko-1.1.0.jbwidget",
+      "sha256": "c43b2a601a6e977113e989d90af55fcd0fb6b6c94e9fe4ebe62b8df496b9be76",
       "description": "Der alte japanische Kalender teilt das Jahr in 72 Abschnitte von etwa fünf Tagen. Kō zeigt, welcher gerade ist, und lässt dich durch das Jahr blättern.",
       "preview": [
         "72 Jahreszeiten",
         "候",
         "Das Jahr in 72 Abschnitten"
       ],
-      "changes": "Das Mini-Widget ist jetzt ein Kalenderblatt mit einem Blatt, gut erkennbar auch im Dock.",
+      "changes": "Eigenes App-Symbol und eine Vorschau in Ichiba.",
       "kind": "app",
       "window": [
         740,
         560
-      ]
+      ],
+      "screenshot": "screenshots/de.jblab.apps.ko-1.1.0.png"
     },
     {
       "id": "de.jblab.apps.ma",
-      "name": "Ma",
-      "version": "1.0.1",
+      "name": "Focus",
+      "version": "1.1.0",
       "publisher": "jblab",
-      "package": "packages/de.jblab.apps.ma-1.0.1.jbwidget",
-      "sha256": "e4aaab819f4c0d334574ba953787f4070c009558e96b841e658a4d80be9c0e85",
-      "description": "Fokus in Runden, mit Pausen zum Durchatmen. Ma 間 heißt im Japanischen der Raum zwischen den Dingen.",
+      "package": "packages/de.jblab.apps.ma-1.1.0.jbwidget",
+      "sha256": "6775c3ecf75ed72b8a6457e6bedb3257df24d44862a243530a033e6f1ba6b06d",
+      "description": "Fokus in Runden, mit Pausen zum Durchatmen. Der Timer läuft weiter, auch wenn das Fenster zu ist.",
       "preview": [
         "Fokus",
         "25:00",
         "Heute 3 Runden"
       ],
-      "changes": "Das Mini-Widget ist jetzt eine helle Kachel mit Ring und Zeit, passend zu den anderen Apps.",
+      "changes": "Neuer Name, eigenes App-Symbol und eine Vorschau in Ichiba.",
       "kind": "app",
       "window": [
         440,
         580
-      ]
+      ],
+      "screenshot": "screenshots/de.jblab.apps.ma-1.1.0.png"
+    },
+    {
+      "id": "de.jblab.apps.yoji",
+      "name": "Todo",
+      "version": "1.1.0",
+      "publisher": "jblab",
+      "package": "packages/de.jblab.apps.yoji-1.1.0.jbwidget",
+      "sha256": "b8aba7ce6b90f3041d54b03f7b690f8e5728953840e8377118a1928b0bd549c4",
+      "description": "Aufgaben eintippen, mit Enter anlegen, abhaken. Im Dock zeigt ein Zähler, wie viele noch offen sind.",
+      "preview": [
+        "Heute",
+        "3 offen",
+        "Todo"
+      ],
+      "changes": "Neuer Name, eigenes App-Symbol und eine Vorschau in Ichiba.",
+      "kind": "app",
+      "window": [
+        520,
+        620
+      ],
+      "screenshot": "screenshots/de.jblab.apps.yoji-1.1.0.png"
     }
   ]
 }
