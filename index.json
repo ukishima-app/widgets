@@ -1,5 +1,66 @@
 {
   "version": 1,
   "widgets": [],
-  "apps": []
+  "apps": [
+    {
+      "id": "de.jblab.apps.fude",
+      "name": "Fude",
+      "version": "1.0.0",
+      "publisher": "jblab",
+      "package": "packages/de.jblab.apps.fude-1.0.0.jbwidget",
+      "sha256": "477d08f798579f37fd06d55d545009921a65f5b2aeaccc14b5d1f26a98e20f9c",
+      "description": "Notizen mit Titel und Text, die sich beim Schreiben selbst sichern. Alles bleibt auf diesem Mac.",
+      "preview": [
+        "Notizen",
+        "筆",
+        "Gesichert auf diesem Mac"
+      ],
+      "changes": "Erste Version.",
+      "kind": "app",
+      "window": [
+        860,
+        560
+      ]
+    },
+    {
+      "id": "de.jblab.apps.ko",
+      "name": "Kō",
+      "version": "1.0.1",
+      "publisher": "jblab",
+      "package": "packages/de.jblab.apps.ko-1.0.1.jbwidget",
+      "sha256": "f0cf09a82d2f386eeacd0e0aa0db77b17a9843205594aad6b47c076e785ea9da",
+      "description": "Der alte japanische Kalender teilt das Jahr in 72 Abschnitte von etwa fünf Tagen. Kō zeigt, welcher gerade ist, und lässt dich durch das Jahr blättern.",
+      "preview": [
+        "72 Jahreszeiten",
+        "候",
+        "Das Jahr in 72 Abschnitten"
+      ],
+      "changes": "Das Mini-Widget ist jetzt ein Kalenderblatt mit einem Blatt, gut erkennbar auch im Dock.",
+      "kind": "app",
+      "window": [
+        740,
+        560
+      ]
+    },
+    {
+      "id": "de.jblab.apps.ma",
+      "name": "Ma",
+      "version": "1.0.1",
+      "publisher": "jblab",
+      "package": "packages/de.jblab.apps.ma-1.0.1.jbwidget",
+      "sha256": "e4aaab819f4c0d334574ba953787f4070c009558e96b841e658a4d80be9c0e85",
+      "description": "Fokus in Runden, mit Pausen zum Durchatmen. Ma 間 heißt im Japanischen der Raum zwischen den Dingen.",
+      "preview": [
+        "Fokus",
+        "25:00",
+        "Heute 3 Runden"
+      ],
+      "changes": "Das Mini-Widget ist jetzt eine helle Kachel mit Ring und Zeit, passend zu den anderen Apps.",
+      "kind": "app",
+      "window": [
+        440,
+        580
+      ]
+    }
+  ]
 }
