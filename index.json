@@ -86,5 +86,347 @@
       ],
       "screenshot": "screenshots/de.jblab.apps.yoji-1.1.1.png"
     }
+  ],
+  "blueprints": [
+    {
+      "id": "de.jblab.widgets.analogclock",
+      "name": "Analoguhr minimal",
+      "version": "1.0.0",
+      "publisher": "jblab",
+      "package": "packages/de.jblab.widgets.analogclock-1.0.0.jbwidget",
+      "sha256": "9da3380722fb4ae909c4fd98d47fd8e92adb7762f8d5c151615811c8cae2abeb",
+      "description": "Eine schlichte Analoguhr.",
+      "preview": [
+        "Uhr",
+        "Zeiger",
+        "minimal"
+      ],
+      "changes": "Erste Version als eigenes Widget aus Ichiba.",
+      "kind": "blueprint",
+      "minAppVersion": "0.3.0",
+      "data": [
+        "time"
+      ]
+    },
+    {
+      "id": "de.jblab.widgets.analogclock.classic",
+      "name": "Analoguhr klassisch",
+      "version": "1.0.0",
+      "publisher": "jblab",
+      "package": "packages/de.jblab.widgets.analogclock.classic-1.0.0.jbwidget",
+      "sha256": "6648068e313333aff2698f4b13b3288d9d2b84a7a6e21265ee9318c5e7291119",
+      "description": "Eine klassische Analoguhr mit Ziffern.",
+      "preview": [
+        "Uhr",
+        "Zeiger",
+        "klassisch"
+      ],
+      "changes": "Erste Version als eigenes Widget aus Ichiba.",
+      "kind": "blueprint",
+      "minAppVersion": "0.3.0",
+      "data": [
+        "time"
+      ]
+    },
+    {
+      "id": "de.jblab.widgets.analogclock.modern",
+      "name": "Analoguhr modern",
+      "version": "1.0.0",
+      "publisher": "jblab",
+      "package": "packages/de.jblab.widgets.analogclock.modern-1.0.0.jbwidget",
+      "sha256": "e2420f450b7086ecf949b6ebe95a8fb790443e7db60545757530fdbcc6ae5f36",
+      "description": "Eine moderne Analoguhr.",
+      "preview": [
+        "Uhr",
+        "Zeiger",
+        "modern"
+      ],
+      "changes": "Erste Version als eigenes Widget aus Ichiba.",
+      "kind": "blueprint",
+      "minAppVersion": "0.3.0",
+      "data": [
+        "time"
+      ]
+    },
+    {
+      "id": "de.jblab.widgets.clock",
+      "name": "Uhr",
+      "version": "1.0.0",
+      "publisher": "jblab",
+      "package": "packages/de.jblab.widgets.clock-1.0.0.jbwidget",
+      "sha256": "f4476ad047a6383ca5f6b39de356ba1b83e9a865f8e9b1cede63534f067e1c10",
+      "description": "Die Uhrzeit, breiter auch mit dem Datum.",
+      "preview": [
+        "Uhr",
+        "14:05",
+        "Mittwoch"
+      ],
+      "changes": "Erste Version als eigenes Widget aus Ichiba.",
+      "kind": "blueprint",
+      "minAppVersion": "0.3.0",
+      "data": [
+        "time"
+      ]
+    },
+    {
+      "id": "de.jblab.widgets.clock.matrix",
+      "name": "Matrixuhr",
+      "version": "1.0.0",
+      "publisher": "jblab",
+      "package": "packages/de.jblab.widgets.clock.matrix-1.0.0.jbwidget",
+      "sha256": "afaa77a5237df2d09d098f3bafc4382f22e70f80efa5c47f503c376559129ca8",
+      "description": "Die Uhrzeit aus Leuchtpunkten.",
+      "preview": [
+        "Uhr",
+        "14:05",
+        "Matrix"
+      ],
+      "changes": "Erste Version als eigenes Widget aus Ichiba.",
+      "kind": "blueprint",
+      "minAppVersion": "0.3.0",
+      "data": [
+        "time"
+      ]
+    },
+    {
+      "id": "de.jblab.widgets.clock.minimal",
+      "name": "Minimaluhr",
+      "version": "1.0.0",
+      "publisher": "jblab",
+      "package": "packages/de.jblab.widgets.clock.minimal-1.0.0.jbwidget",
+      "sha256": "e0d0566c77256df37518ee28263c980335bdfe4a4854a5fb31330f15ca162747",
+      "description": "Die Uhrzeit, ganz schlicht.",
+      "preview": [
+        "Uhr",
+        "14:05",
+        "minimal"
+      ],
+      "changes": "Erste Version als eigenes Widget aus Ichiba.",
+      "kind": "blueprint",
+      "minAppVersion": "0.3.0",
+      "data": [
+        "time"
+      ]
+    },
+    {
+      "id": "de.jblab.widgets.clock.segment",
+      "name": "Neon-Segmentuhr",
+      "version": "1.0.0",
+      "publisher": "jblab",
+      "package": "packages/de.jblab.widgets.clock.segment-1.0.0.jbwidget",
+      "sha256": "ebffef8db39ea2eca80cc0e648652f3544dd794763274adcc78875d03b93d18b",
+      "description": "Die Uhrzeit in leuchtenden Segmenten.",
+      "preview": [
+        "Uhr",
+        "14:05",
+        "Neon"
+      ],
+      "changes": "Erste Version als eigenes Widget aus Ichiba.",
+      "kind": "blueprint",
+      "minAppVersion": "0.3.0",
+      "data": [
+        "time"
+      ]
+    },
+    {
+      "id": "de.jblab.widgets.flipclock",
+      "name": "Klappuhr",
+      "version": "1.0.0",
+      "publisher": "jblab",
+      "package": "packages/de.jblab.widgets.flipclock-1.0.0.jbwidget",
+      "sha256": "64690c273dfee5bad78bc6e031fac4099d6963ae2c5f4f95437da341d1c8adfa",
+      "description": "Die Uhrzeit auf Klappziffern.",
+      "preview": [
+        "Uhr",
+        "14:05",
+        "Klappen"
+      ],
+      "changes": "Erste Version als eigenes Widget aus Ichiba.",
+      "kind": "blueprint",
+      "minAppVersion": "0.3.0",
+      "data": [
+        "time"
+      ]
+    },
+    {
+      "id": "de.jblab.widgets.weather.details",
+      "name": "Wetterdetails",
+      "version": "1.0.0",
+      "publisher": "jblab",
+      "package": "packages/de.jblab.widgets.weather.details-1.0.0.jbwidget",
+      "sha256": "69897b66d2c9750f6fd297926ec04ef9442877090bb458d0dde64fafc307ac88",
+      "description": "Gefühlte Temperatur, Luftfeuchte und Wind. Für Orte in Deutschland vom Deutschen Wetterdienst, sonst von Open-Meteo.",
+      "preview": [
+        "Details",
+        "12°",
+        "Gefühlt 10°"
+      ],
+      "changes": "Erste Version als eigenes Widget aus Ichiba.",
+      "kind": "blueprint",
+      "minAppVersion": "0.3.0",
+      "data": [
+        "weather"
+      ]
+    },
+    {
+      "id": "de.jblab.widgets.weather.forecast",
+      "name": "Vorhersage",
+      "version": "1.0.0",
+      "publisher": "jblab",
+      "package": "packages/de.jblab.widgets.weather.forecast-1.0.0.jbwidget",
+      "sha256": "65d8d3fadadf1fd4713afab172ad0ef39b01c499027e8a5ffff88fa2ced82e7a",
+      "description": "Das Wetter jetzt und die nächsten Stunden; je breiter, desto mehr Stunden. Für Orte in Deutschland vom Deutschen Wetterdienst, sonst von Open-Meteo.",
+      "preview": [
+        "Vorhersage",
+        "12°",
+        "14 · 15 · 16 Uhr"
+      ],
+      "changes": "Erste Version als eigenes Widget aus Ichiba.",
+      "kind": "blueprint",
+      "minAppVersion": "0.3.0",
+      "data": [
+        "weather"
+      ]
+    },
+    {
+      "id": "de.jblab.widgets.weather.horizon",
+      "name": "Horizont",
+      "version": "1.0.0",
+      "publisher": "jblab",
+      "package": "packages/de.jblab.widgets.weather.horizon-1.0.0.jbwidget",
+      "sha256": "ccef98d709a6cbc9a0e0484c4f5087a4ada67e4c9a912ea7bb297081c29fb93e",
+      "description": "Der Himmel gerade: Tag, Dämmerung oder Nacht, die Sonne auf ihrem Bogen. Für Orte in Deutschland vom Deutschen Wetterdienst, sonst von Open-Meteo.",
+      "preview": [
+        "Horizont",
+        "Tag",
+        "12°"
+      ],
+      "changes": "Erste Version als eigenes Widget aus Ichiba.",
+      "kind": "blueprint",
+      "minAppVersion": "0.3.0",
+      "data": [
+        "weather"
+      ]
+    },
+    {
+      "id": "de.jblab.widgets.weather.humidity",
+      "name": "Luftfeuchte",
+      "version": "1.0.0",
+      "publisher": "jblab",
+      "package": "packages/de.jblab.widgets.weather.humidity-1.0.0.jbwidget",
+      "sha256": "f48317238ce65dd1e8a33a5e290546496256b03f20bdcdc06517b55958d034cc",
+      "description": "Die relative Luftfeuchte in Prozent. Für Orte in Deutschland vom Deutschen Wetterdienst, sonst von Open-Meteo.",
+      "preview": [
+        "Luftfeuchte",
+        "72 %",
+        "jetzt"
+      ],
+      "changes": "Erste Version als eigenes Widget aus Ichiba.",
+      "kind": "blueprint",
+      "minAppVersion": "0.3.0",
+      "data": [
+        "weather"
+      ]
+    },
+    {
+      "id": "de.jblab.widgets.weather.sun",
+      "name": "Sonne und Regen",
+      "version": "1.0.0",
+      "publisher": "jblab",
+      "package": "packages/de.jblab.widgets.weather.sun-1.0.0.jbwidget",
+      "sha256": "bbba2a3cc0cbc9bb7edbb83ea612ae6f8045bde036732d0b60f6a42f7fd24d78",
+      "description": "Sonnenaufgang, Sonnenuntergang und die Regenwahrscheinlichkeit heute. Für Orte in Deutschland vom Deutschen Wetterdienst, sonst von Open-Meteo.",
+      "preview": [
+        "Sonne",
+        "08:14",
+        "Regen 20 %"
+      ],
+      "changes": "Erste Version als eigenes Widget aus Ichiba.",
+      "kind": "blueprint",
+      "minAppVersion": "0.3.0",
+      "data": [
+        "weather"
+      ]
+    },
+    {
+      "id": "de.jblab.widgets.weather.symbol",
+      "name": "Wetterlage",
+      "version": "1.0.0",
+      "publisher": "jblab",
+      "package": "packages/de.jblab.widgets.weather.symbol-1.0.0.jbwidget",
+      "sha256": "f30dfa28c2bcc66ddf3fc013efd3a18f1f30e8ed64c291a75c1426ab6693628b",
+      "description": "Nur das Wettersymbol, auf einer quadratischen Kachel. Für Orte in Deutschland vom Deutschen Wetterdienst, sonst von Open-Meteo.",
+      "preview": [
+        "Wetterlage",
+        "Wolke",
+        "jetzt"
+      ],
+      "changes": "Erste Version als eigenes Widget aus Ichiba.",
+      "kind": "blueprint",
+      "minAppVersion": "0.3.0",
+      "data": [
+        "weather"
+      ]
+    },
+    {
+      "id": "de.jblab.widgets.weather.temp",
+      "name": "Temperatur",
+      "version": "1.0.0",
+      "publisher": "jblab",
+      "package": "packages/de.jblab.widgets.weather.temp-1.0.0.jbwidget",
+      "sha256": "737df5bdbe66f4e4f5319d2e37b78bb4e68da69312a9166ac910019ec3a318a1",
+      "description": "Nur die Temperatur, auf einer quadratischen Kachel. Für Orte in Deutschland vom Deutschen Wetterdienst, sonst von Open-Meteo.",
+      "preview": [
+        "Temperatur",
+        "12°",
+        "jetzt"
+      ],
+      "changes": "Erste Version als eigenes Widget aus Ichiba.",
+      "kind": "blueprint",
+      "minAppVersion": "0.3.0",
+      "data": [
+        "weather"
+      ]
+    },
+    {
+      "id": "de.jblab.widgets.weather",
+      "name": "Wetter",
+      "version": "1.0.0",
+      "publisher": "jblab",
+      "package": "packages/de.jblab.widgets.weather-1.0.0.jbwidget",
+      "sha256": "6ea7b1e8918f5378fff578ff2b6da7d97bd172f01edefb3c51975d75a8654ac9",
+      "description": "Temperatur und Wetterlage, breiter auch mit Ort, Höchst- und Tiefstwert und dem Wetter in Worten. Für Orte in Deutschland vom Deutschen Wetterdienst, sonst von Open-Meteo.",
+      "preview": [
+        "Wetter",
+        "12°",
+        "Teils bewölkt"
+      ],
+      "changes": "Erste Version als eigenes Widget aus Ichiba.",
+      "kind": "blueprint",
+      "minAppVersion": "0.3.0",
+      "data": [
+        "weather"
+      ]
+    },
+    {
+      "id": "de.jblab.widgets.weather.wind",
+      "name": "Wind",
+      "version": "1.0.0",
+      "publisher": "jblab",
+      "package": "packages/de.jblab.widgets.weather.wind-1.0.0.jbwidget",
+      "sha256": "eb77d1ca530a39aca5117c899092973fb8b38d63a17e3aa662df6e4718a8129f",
+      "description": "Die Windgeschwindigkeit in km/h. Für Orte in Deutschland vom Deutschen Wetterdienst, sonst von Open-Meteo.",
+      "preview": [
+        "Wind",
+        "14",
+        "km/h"
+      ],
+      "changes": "Erste Version als eigenes Widget aus Ichiba.",
+      "kind": "blueprint",
+      "minAppVersion": "0.3.0",
+      "data": [
+        "weather"
+      ]
+    }
   ]
 }
