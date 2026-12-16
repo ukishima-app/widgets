@@ -47,23 +47,23 @@
     {
       "id": "de.jblab.apps.ma",
       "name": "Focus",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "publisher": "jblab",
-      "package": "packages/de.jblab.apps.ma-1.1.1.jbwidget",
-      "sha256": "b10866e016ec4629f18090a5743641b0ec9220d8a10c055f7b9bcf18aab56eab",
+      "package": "packages/de.jblab.apps.ma-1.1.2.jbwidget",
+      "sha256": "6ed9f85479340baebd2f659d74228d8846018587cdca274718dc772373fa21cb",
       "description": "Fokus in Runden, mit Pausen zum Durchatmen. Der Timer läuft weiter, auch wenn das Fenster zu ist.",
       "preview": [
         "Fokus",
         "25:00",
         "Heute 3 Runden"
       ],
-      "changes": "Neues App-Symbol, auch als Mini-Widget im Dock.",
+      "changes": "Im Dock ist die Zeit jetzt groß und gut lesbar, ein Ring zeigt den Fortschritt.",
       "kind": "app",
       "window": [
         440,
         580
       ],
-      "screenshot": "screenshots/de.jblab.apps.ma-1.1.1.png"
+      "screenshot": "screenshots/de.jblab.apps.ma-1.1.2.png"
     },
     {
       "id": "de.jblab.apps.yoji",
