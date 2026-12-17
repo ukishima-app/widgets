@@ -89,6 +89,26 @@
   ],
   "blueprints": [
     {
+      "id": "de.jblab.widgets.agenda",
+      "name": "Nächster Termin",
+      "version": "1.0.0",
+      "publisher": "jblab",
+      "package": "packages/de.jblab.widgets.agenda-1.0.0.jbwidget",
+      "sha256": "27349cff1f33bc336744c965629bb46de48d57b4474e65e2fecb75ed61bab28b",
+      "description": "Der nächste Termin und wie viele heute noch kommen. Ein Klick zeigt alle.",
+      "preview": [
+        "Nächster Termin",
+        "Kalender",
+        "Ichiba"
+      ],
+      "changes": "Erste Version als eigenes Widget aus Ichiba.",
+      "kind": "blueprint",
+      "minAppVersion": "0.4.0",
+      "data": [
+        "calendar"
+      ]
+    },
+    {
       "id": "de.jblab.widgets.analogclock",
       "name": "Analoguhr minimal",
       "version": "1.0.0",
@@ -146,6 +166,26 @@
       "minAppVersion": "0.3.0",
       "data": [
         "time"
+      ]
+    },
+    {
+      "id": "de.jblab.widgets.battery",
+      "name": "Akku",
+      "version": "1.0.0",
+      "publisher": "jblab",
+      "package": "packages/de.jblab.widgets.battery-1.0.0.jbwidget",
+      "sha256": "930437d34258842c9cece2200100df7f2ae8829ddaa908a34dfecc398c9fdfd1",
+      "description": "Der Akkustand als Ring, mit Blitz beim Laden.",
+      "preview": [
+        "Akku",
+        "System",
+        "Ichiba"
+      ],
+      "changes": "Erste Version als eigenes Widget aus Ichiba.",
+      "kind": "blueprint",
+      "minAppVersion": "0.4.0",
+      "data": [
+        "system"
       ]
     },
     {
@@ -229,6 +269,126 @@
       ]
     },
     {
+      "id": "de.jblab.widgets.cpu",
+      "name": "CPU",
+      "version": "1.0.0",
+      "publisher": "jblab",
+      "package": "packages/de.jblab.widgets.cpu-1.0.0.jbwidget",
+      "sha256": "0aee29677deb426b9a0ad06d2477fa6429100c3333fe50b20fdd73b24d73562a",
+      "description": "Die Auslastung des Prozessors als Ring.",
+      "preview": [
+        "CPU",
+        "System",
+        "Ichiba"
+      ],
+      "changes": "Erste Version als eigenes Widget aus Ichiba.",
+      "kind": "blueprint",
+      "minAppVersion": "0.4.0",
+      "data": [
+        "system"
+      ]
+    },
+    {
+      "id": "de.jblab.widgets.cpu.chart",
+      "name": "CPU-Verlauf",
+      "version": "1.0.0",
+      "publisher": "jblab",
+      "package": "packages/de.jblab.widgets.cpu.chart-1.0.0.jbwidget",
+      "sha256": "ddc9ab2234b4ba41270bdfedc13b2b4ff4d7ecc4adc3f715ad6cbce7a54c0e91",
+      "description": "Die Auslastung des Prozessors der letzten Minute als Kurve.",
+      "preview": [
+        "CPU-Verlauf",
+        "System",
+        "Ichiba"
+      ],
+      "changes": "Erste Version als eigenes Widget aus Ichiba.",
+      "kind": "blueprint",
+      "minAppVersion": "0.4.0",
+      "data": [
+        "system"
+      ]
+    },
+    {
+      "id": "de.jblab.widgets.date",
+      "name": "Datum",
+      "version": "1.0.0",
+      "publisher": "jblab",
+      "package": "packages/de.jblab.widgets.date-1.0.0.jbwidget",
+      "sha256": "5356df8f5a12d44c316c20dec6268b7e1b93c4dca07a9cb16d944c35f981ef4c",
+      "description": "Wochentag, Tag und Monat wie auf einem Abreißkalender.",
+      "preview": [
+        "Datum",
+        "Kalender",
+        "Ichiba"
+      ],
+      "changes": "Erste Version als eigenes Widget aus Ichiba.",
+      "kind": "blueprint",
+      "minAppVersion": "0.4.0",
+      "data": [
+        "calendar"
+      ]
+    },
+    {
+      "id": "de.jblab.widgets.daybrowser",
+      "name": "Tag zum Blättern",
+      "version": "1.0.0",
+      "publisher": "jblab",
+      "package": "packages/de.jblab.widgets.daybrowser-1.0.0.jbwidget",
+      "sha256": "c1d886fa74f1e51a34b985500d550fefe80997916166420021de2f30d19ffc36",
+      "description": "Die Termine eines Tages. Mit den Pfeilen blätterst du durch die Tage.",
+      "preview": [
+        "Tag zum Blättern",
+        "Kalender",
+        "Ichiba"
+      ],
+      "changes": "Erste Version als eigenes Widget aus Ichiba.",
+      "kind": "blueprint",
+      "minAppVersion": "0.4.0",
+      "data": [
+        "calendar"
+      ]
+    },
+    {
+      "id": "de.jblab.widgets.disk",
+      "name": "Speicherplatz",
+      "version": "1.0.0",
+      "publisher": "jblab",
+      "package": "packages/de.jblab.widgets.disk-1.0.0.jbwidget",
+      "sha256": "230e6ce9e180677f64d3c550e24dd9e4b8e673bab5f6062e9bb3d1eae30de31f",
+      "description": "Wie viel Platz auf dem Startvolume frei ist.",
+      "preview": [
+        "Speicherplatz",
+        "System",
+        "Ichiba"
+      ],
+      "changes": "Erste Version als eigenes Widget aus Ichiba.",
+      "kind": "blueprint",
+      "minAppVersion": "0.4.0",
+      "data": [
+        "system"
+      ]
+    },
+    {
+      "id": "de.jblab.widgets.events",
+      "name": "Nur Termine",
+      "version": "1.0.0",
+      "publisher": "jblab",
+      "package": "packages/de.jblab.widgets.events-1.0.0.jbwidget",
+      "sha256": "ad9b7a1f877d4696aefe5a4342aba2def2540e39298b0a879812577c68dbf391",
+      "description": "Die nächsten Termine mit Farbe und Uhrzeit, ohne Datum.",
+      "preview": [
+        "Nur Termine",
+        "Kalender",
+        "Ichiba"
+      ],
+      "changes": "Erste Version als eigenes Widget aus Ichiba.",
+      "kind": "blueprint",
+      "minAppVersion": "0.4.0",
+      "data": [
+        "calendar"
+      ]
+    },
+    {
       "id": "de.jblab.widgets.flipclock",
       "name": "Klappuhr",
       "version": "1.0.0",
@@ -246,6 +406,286 @@
       "minAppVersion": "0.3.0",
       "data": [
         "time"
+      ]
+    },
+    {
+      "id": "de.jblab.widgets.minimonth",
+      "name": "Monatskalender",
+      "version": "1.0.0",
+      "publisher": "jblab",
+      "package": "packages/de.jblab.widgets.minimonth-1.0.0.jbwidget",
+      "sha256": "d532ae66a158a7b06e702271c7dcd2bf1313a83947d0b2cf38f6e90778491047",
+      "description": "Der Monat als Raster mit dem heutigen Tag. In kleinen Docks die Wochen um heute.",
+      "preview": [
+        "Monatskalender",
+        "Kalender",
+        "Ichiba"
+      ],
+      "changes": "Erste Version als eigenes Widget aus Ichiba.",
+      "kind": "blueprint",
+      "minAppVersion": "0.4.0",
+      "data": [
+        "time"
+      ]
+    },
+    {
+      "id": "de.jblab.widgets.month",
+      "name": "Woche und Termine",
+      "version": "1.0.0",
+      "publisher": "jblab",
+      "package": "packages/de.jblab.widgets.month-1.0.0.jbwidget",
+      "sha256": "abd7ccd8a963f1aa689fefde8ce519177a0f178fc4bc3ea62c150b4a2a736b05",
+      "description": "Die Woche mit dem heutigen Tag und die nächsten Termine daneben.",
+      "preview": [
+        "Woche und Termine",
+        "Kalender",
+        "Ichiba"
+      ],
+      "changes": "Erste Version als eigenes Widget aus Ichiba.",
+      "kind": "blueprint",
+      "minAppVersion": "0.4.0",
+      "data": [
+        "calendar"
+      ]
+    },
+    {
+      "id": "de.jblab.widgets.monthdots",
+      "name": "Monatsfortschritt",
+      "version": "1.0.0",
+      "publisher": "jblab",
+      "package": "packages/de.jblab.widgets.monthdots-1.0.0.jbwidget",
+      "sha256": "8a93ee3a924f27b846c8ce301cb34314f56375fff70766dfe44f541cd2ce21ec",
+      "description": "Der Monat als Punkte, einer pro Tag, mit den Tagen, die noch bleiben.",
+      "preview": [
+        "Monatsfortschritt",
+        "Kalender",
+        "Ichiba"
+      ],
+      "changes": "Erste Version als eigenes Widget aus Ichiba.",
+      "kind": "blueprint",
+      "minAppVersion": "0.4.0",
+      "data": [
+        "time"
+      ]
+    },
+    {
+      "id": "de.jblab.widgets.music",
+      "name": "Musik",
+      "version": "1.0.0",
+      "publisher": "jblab",
+      "package": "packages/de.jblab.widgets.music-1.0.0.jbwidget",
+      "sha256": "fcade5486c4f73d620ed2f259c08e8689984a67509992baefbe9e8c09176ecf1",
+      "description": "Was gerade läuft, mit Cover, Fortschritt und Steuerung.",
+      "preview": [
+        "Musik",
+        "Musik",
+        "Ichiba"
+      ],
+      "changes": "Erste Version als eigenes Widget aus Ichiba.",
+      "kind": "blueprint",
+      "minAppVersion": "0.4.0",
+      "data": [
+        "music"
+      ]
+    },
+    {
+      "id": "de.jblab.widgets.music.compact",
+      "name": "Kompakter Player",
+      "version": "1.0.0",
+      "publisher": "jblab",
+      "package": "packages/de.jblab.widgets.music.compact-1.0.0.jbwidget",
+      "sha256": "eaea04d4683768a205cfff59397d5dd3450e86e821d7a228c70ce28628cb6f41",
+      "description": "Cover, Titel und Fortschritt. Die Tasten erscheinen, wenn du darauf zeigst.",
+      "preview": [
+        "Kompakter Player",
+        "Musik",
+        "Ichiba"
+      ],
+      "changes": "Erste Version als eigenes Widget aus Ichiba.",
+      "kind": "blueprint",
+      "minAppVersion": "0.4.0",
+      "data": [
+        "music"
+      ]
+    },
+    {
+      "id": "de.jblab.widgets.music.cover",
+      "name": "Albumcover",
+      "version": "1.0.0",
+      "publisher": "jblab",
+      "package": "packages/de.jblab.widgets.music.cover-1.0.0.jbwidget",
+      "sha256": "cba11a895397514e2260c1ac611c51f8b65d6da694dc6eb6f995b36de62b6dd0",
+      "description": "Nur das Cover mit einer feinen Fortschrittslinie. Zeigen blendet Abspielen ein.",
+      "preview": [
+        "Albumcover",
+        "Musik",
+        "Ichiba"
+      ],
+      "changes": "Erste Version als eigenes Widget aus Ichiba.",
+      "kind": "blueprint",
+      "minAppVersion": "0.4.0",
+      "data": [
+        "music"
+      ]
+    },
+    {
+      "id": "de.jblab.widgets.music.coverplayer",
+      "name": "Cover-Player",
+      "version": "1.0.0",
+      "publisher": "jblab",
+      "package": "packages/de.jblab.widgets.music.coverplayer-1.0.0.jbwidget",
+      "sha256": "7e86c5a3ec7f581665bb0c4d91f6e0cd1127f032050108cca7ae1dd28cb7b88f",
+      "description": "Das Cover läuft in seine eigene Farbe aus, daneben Titel und Tasten.",
+      "preview": [
+        "Cover-Player",
+        "Musik",
+        "Ichiba"
+      ],
+      "changes": "Erste Version als eigenes Widget aus Ichiba.",
+      "kind": "blueprint",
+      "minAppVersion": "0.4.0",
+      "data": [
+        "music"
+      ]
+    },
+    {
+      "id": "de.jblab.widgets.music.tape",
+      "name": "Kassette",
+      "version": "1.0.0",
+      "publisher": "jblab",
+      "package": "packages/de.jblab.widgets.music.tape-1.0.0.jbwidget",
+      "sha256": "4ccff495972161d8b6963483ee96d7f50c59e46710568841bf42e00788c042a8",
+      "description": "Eine Kassette mit dem Titel auf dem Etikett; das Band wandert von Spule zu Spule.",
+      "preview": [
+        "Kassette",
+        "Musik",
+        "Ichiba"
+      ],
+      "changes": "Erste Version als eigenes Widget aus Ichiba.",
+      "kind": "blueprint",
+      "minAppVersion": "0.4.0",
+      "data": [
+        "music"
+      ]
+    },
+    {
+      "id": "de.jblab.widgets.music.vinyl",
+      "name": "Plattenspieler",
+      "version": "1.0.0",
+      "publisher": "jblab",
+      "package": "packages/de.jblab.widgets.music.vinyl-1.0.0.jbwidget",
+      "sha256": "598946bc4ef3f2ff802ce419e2523ff72732ede70bef63b0dab1838cc718d374",
+      "description": "Die Platte dreht sich, solange Musik läuft; der Tonarm schwenkt beim Abspielen auf.",
+      "preview": [
+        "Plattenspieler",
+        "Musik",
+        "Ichiba"
+      ],
+      "changes": "Erste Version als eigenes Widget aus Ichiba.",
+      "kind": "blueprint",
+      "minAppVersion": "0.4.0",
+      "data": [
+        "music"
+      ]
+    },
+    {
+      "id": "de.jblab.widgets.network",
+      "name": "Netzwerk",
+      "version": "1.0.0",
+      "publisher": "jblab",
+      "package": "packages/de.jblab.widgets.network-1.0.0.jbwidget",
+      "sha256": "0d648e24b3b3aa0c1b2c7008d332d9989b227bfb6012609b273bdaa920f32ace",
+      "description": "Wie schnell gerade geladen und gesendet wird.",
+      "preview": [
+        "Netzwerk",
+        "System",
+        "Ichiba"
+      ],
+      "changes": "Erste Version als eigenes Widget aus Ichiba.",
+      "kind": "blueprint",
+      "minAppVersion": "0.4.0",
+      "data": [
+        "system"
+      ]
+    },
+    {
+      "id": "de.jblab.widgets.ram",
+      "name": "Arbeitsspeicher",
+      "version": "1.0.0",
+      "publisher": "jblab",
+      "package": "packages/de.jblab.widgets.ram-1.0.0.jbwidget",
+      "sha256": "86561cd0534558d67e8ca13a033ec55837df9a2019dc0fea53bf39e3ebe4404e",
+      "description": "Der belegte Arbeitsspeicher als Ring.",
+      "preview": [
+        "Arbeitsspeicher",
+        "System",
+        "Ichiba"
+      ],
+      "changes": "Erste Version als eigenes Widget aus Ichiba.",
+      "kind": "blueprint",
+      "minAppVersion": "0.4.0",
+      "data": [
+        "system"
+      ]
+    },
+    {
+      "id": "de.jblab.widgets.ram.chart",
+      "name": "Arbeitsspeicher-Verlauf",
+      "version": "1.0.0",
+      "publisher": "jblab",
+      "package": "packages/de.jblab.widgets.ram.chart-1.0.0.jbwidget",
+      "sha256": "163fc2ef2d2cf16be092aa8c62f4412936fa031514165020acfef3a1c71ceab4",
+      "description": "Der belegte Arbeitsspeicher der letzten Minute als Kurve.",
+      "preview": [
+        "Arbeitsspeicher-Verlauf",
+        "System",
+        "Ichiba"
+      ],
+      "changes": "Erste Version als eigenes Widget aus Ichiba.",
+      "kind": "blueprint",
+      "minAppVersion": "0.4.0",
+      "data": [
+        "system"
+      ]
+    },
+    {
+      "id": "de.jblab.widgets.timer",
+      "name": "Fokus-Timer",
+      "version": "1.0.0",
+      "publisher": "jblab",
+      "package": "packages/de.jblab.widgets.timer-1.0.0.jbwidget",
+      "sha256": "4f9510d040d843acba323d1bb136670940be6323773c1de8f702df5485ce9a24",
+      "description": "Ein Fokus-Timer mit 25 Minuten, Pause und Stopp.",
+      "preview": [
+        "Fokus-Timer",
+        "Fokus",
+        "Ichiba"
+      ],
+      "changes": "Erste Version als eigenes Widget aus Ichiba.",
+      "kind": "blueprint",
+      "minAppVersion": "0.4.0",
+      "data": [
+        "time"
+      ]
+    },
+    {
+      "id": "de.jblab.widgets.upcoming",
+      "name": "Anstehend",
+      "version": "1.0.0",
+      "publisher": "jblab",
+      "package": "packages/de.jblab.widgets.upcoming-1.0.0.jbwidget",
+      "sha256": "dd0fc0acd45ad357227998bd298c4850e2679610e57529e3b339bd8ed97a0070",
+      "description": "Das heutige Datum und daneben die nächsten Termine.",
+      "preview": [
+        "Anstehend",
+        "Kalender",
+        "Ichiba"
+      ],
+      "changes": "Erste Version als eigenes Widget aus Ichiba.",
+      "kind": "blueprint",
+      "minAppVersion": "0.4.0",
+      "data": [
+        "calendar"
       ]
     },
     {
@@ -426,6 +866,26 @@
       "minAppVersion": "0.3.0",
       "data": [
         "weather"
+      ]
+    },
+    {
+      "id": "de.jblab.widgets.year",
+      "name": "Jahresfortschritt",
+      "version": "1.0.0",
+      "publisher": "jblab",
+      "package": "packages/de.jblab.widgets.year-1.0.0.jbwidget",
+      "sha256": "e8a03c4b5456c7c00bb124f7b4014b8784fe38bae0aeb33a318cdf73b0ed1ea2",
+      "description": "Das Jahr als Punkte, einer pro Tag, mit den Tagen, die noch bleiben.",
+      "preview": [
+        "Jahresfortschritt",
+        "Kalender",
+        "Ichiba"
+      ],
+      "changes": "Erste Version als eigenes Widget aus Ichiba.",
+      "kind": "blueprint",
+      "minAppVersion": "0.4.0",
+      "data": [
+        "time"
       ]
     }
   ]
